@@ -26,11 +26,18 @@ This project analyzes retail sales data using PostgreSQL, Python, Pandas, and Ma
 - Laptop was the highest revenue-generating product.
 
 ## Visualizations
-The `charts` folder contains:
-- Product-wise Revenue
-- Category-wise Revenue Distribution
-- Region-wise Revenue
-- Monthly Revenue Trend
+
+### 1. Product-wise Revenue Analysis
+![Product Revenue](charts/product_revenue.png)
+
+### 2. Category-wise Revenue Distribution
+![Category Revenue](charts/category_revenue.png)
+
+### 3. Region-wise Revenue Analysis
+![Region Revenue](charts/region_revenue.png)
+
+### 4. Monthly Revenue Trend
+![Monthly Revenue](charts/monthly_revenue.png)
 
 ## How to Run
 1. Clone this repository.
